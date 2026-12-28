@@ -1,4 +1,10 @@
-## Hi there 👋
+### Hi, I'm Teagan Sharma 👋
+
+- 🧬 **B.Sc. (Hons. with Research) Biotechnology & Bioinformatics** student at D. Y. Patil Deemed to be University, Navi Mumbai, India
+- 🧠 **Research Interests:** Human brain organoids & assembloids, neurodevelopmental and neurodegenerative disorders, neural circuit assembly, and single-cell/transcriptomic bioinformatics
+- 💻 **Technical Toolkit:** Python (`pandas`, `numpy`, `matplotlib`, `seaborn`), R, C/C++, Sequence Alignment (`BLAST`, `ClustalW`), Phylogenetics, and CRISPR/Cas9 gRNA design fundamentals
+- 📫 **Reach me:** [tea.sha.bt25@dypatil.edu](mailto:tea.sha.bt25@dypatil.edu) · [teagans.study@gmail.com](mailto:teagans.study@gmail.com) · [LinkedIn](https://linkedin.com)
+
 
 <!--
 **teagansstudy-ui/teagansstudy-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
